@@ -1,0 +1,79 @@
+/* Editor Styling */
+
+.editor-wrapper {
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.dialogue-editor {
+  min-height: 500px;
+  padding: 40px;
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #1a1a1a;
+}
+
+.dialogue-editor:focus {
+  outline: none;
+}
+
+/* Placeholder */
+.dialogue-editor[data-placeholder]:empty::before {
+  content: attr(data-placeholder);
+  color: #9ca3af;
+  pointer-events: none;
+  position: absolute;
+}
+
+/* Prose styling for better readability */
+.dialogue-editor p {
+  margin-bottom: 1em;
+}
+
+.dialogue-editor h1 {
+  font-size: 2em;
+  font-weight: bold;
+  margin-top: 0.67em;
+  margin-bottom: 0.67em;
+}
+
+.dialogue-editor h2 {
+  font-size: 1.5em;
+  font-weight: bold;
+  margin-top: 0.83em;
+  margin-bottom: 0.83em;
+}
+
+.dialogue-editor h3 {
+  font-size: 1.17em;
+  font-weight: bold;
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+
+.dialogue-editor ul,
+.dialogue-editor ol {
+  padding-left: 2em;
+  margin: 1em 0;
+}
+
+.dialogue-editor blockquote {
+  border-left: 4px solid #e5e7eb;
+  padding-left: 1em;
+  color: #6b7280;
+  font-style: italic;
+  margin: 1.5em 0;
+}
+
+.dialogue-editor code {
+  background-color: #f3f4f6;
+  padding: 0.2em 0.4em;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9em;
+}
